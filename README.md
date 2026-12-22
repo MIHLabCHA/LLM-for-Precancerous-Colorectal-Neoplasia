@@ -7,7 +7,6 @@ Research code for investigating large language models (LLMs) and machine-learnin
 | File | Purpose |
 |---|---|
 | `Serialization.ipynb` | Serialize clinical biomarkers using 27 features and prepare augmented cross-validation datasets. |
-| `Serialization_10.ipynb` | Corresponding serialization and augmentation workflow using 10 features. |
 | `Classification.ipynb` | Five-fold LLM-based classification with LoRA fine-tuning. |
 | `utils_classification.py` | Shared random-seed, weighted training, and classification metric functions. |
 | `SHAP10.ipynb` | TabNet training/evaluation, out-of-fold predictions, and SHAP analyses, including both 10- and 27-feature workflows. |
