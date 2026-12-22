@@ -1,0 +1,17 @@
+jupyter
+numpy
+pandas
+openpyxl
+scikit-learn
+torch
+transformers
+accelerate
+datasets
+peft
+bitsandbytes
+wandb
+pytorch-tabnet
+shap
+matplotlib
+seaborn
+tqdm
