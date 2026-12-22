@@ -31,5 +31,3 @@ The classification notebook defaults to a local BioMistral model directory, uses
 ## Data and scope
 
 Patient-level datasets, model weights, generated responses, and saved notebook execution outputs are not included. Access to the required clinical datasets must be obtained through the appropriate authorized channels. The original research code is supplied without changes to the model logic, training configuration, or batch-inference prompts; the two optional single-case demonstrations read their input from a local file rather than containing an embedded patient record.
-
-This repository contains the original research notebooks, not the later Google Colab adaptations. It is intended for research use.
